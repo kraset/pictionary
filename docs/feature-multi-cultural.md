@@ -7,6 +7,13 @@ När det gäller frukter: många frukter som mango, ananas, etc är välkända i
 Spelet spelas i Sverige och tanken är också att thailändare som nu bor här och spelar spelet ska lära sig svenska, så vi kan ha lite mer svensk-betonat, dvs därför är det tillåtet med frukter/bär som blåbär.
 
 
+# Lagnamn
+Varje lag ska få välja namn när man startar spelet, inte bara blå röd och grön.
+- Man ska få vara 4 olika lag (minns ej om det bara är 3 nuläget...). Blå, röd och grön... lila?
+- Först väljer man antal lag, sedan skriver varje lag in sitt namn.
+- Lagnamnen ska skrivas ut under spelets gång, t ex när det är röda lagets tur, skriv ut lagnamnet med röd färg, så använd gärna färger fortfarande av pedagogiska skäl när det gäller font i vissa fall.
+
+
 # Flerspråkigt
 Spelet ska visa varje ord på 3 språk: Svenska, engelska och thai. Vi behöver alltså strukturera om json filen så att varje ord visas på 3 språk. Du avgör själv en förbättrad struktur.
 
